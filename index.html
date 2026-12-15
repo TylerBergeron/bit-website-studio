@@ -249,20 +249,20 @@
   .pv + .sample-note{ text-align:center; }
 
   /* mini site preview — colors driven by --pv-* vars set from JS */
-  .pv{ --pv-bg:#fdf8ee; --pv-ink:#2b2118; --pv-main:#b3392e; --pv-acc:#e8b33c; background:var(--pv-bg); color:var(--pv-ink); font-family:var(--font-body); font-size:14px; text-align:left; }
-  .pv-offer{ background:var(--pv-main); color:#fff; text-align:center; font-weight:800; font-size:.8rem; letter-spacing:.01em; padding:8px 12px; }
+  .pv{ --pv-bg:#fdf8ee; --pv-ink:#2b2118; --pv-main:#b3392e; --pv-acc:#e8b33c; --pv-on-main:#ffffff; background:var(--pv-bg); color:var(--pv-ink); font-family:var(--font-body); font-size:14px; text-align:left; }
+  .pv-offer{ background:var(--pv-main); color:var(--pv-on-main); text-align:center; font-weight:800; font-size:.8rem; letter-spacing:.01em; padding:8px 12px; }
   .pv-nav{ display:flex; align-items:center; gap:10px; padding:12px 16px; border-bottom:2px solid var(--pv-main); }
   .pv-nav .pv-logo{ font-family:var(--font-display); font-weight:700; font-size:1.04rem; letter-spacing:-.02em; }
   .pv-nav .pv-links{ margin-left:auto; display:flex; gap:12px; font-size:.78rem; font-weight:700; opacity:.85; }
   @media (max-width:480px){ .pv-nav .pv-links{ display:none; } }
-  .pv-nav .pv-call{ font-family:var(--font-display); background:var(--pv-main); color:#fff; border-radius:999px; padding:7px 13px; font-size:.76rem; font-weight:700; letter-spacing:-.01em; white-space:nowrap; }
+  .pv-nav .pv-call{ font-family:var(--font-display); background:var(--pv-main); color:var(--pv-on-main); border-radius:999px; padding:7px 13px; font-size:.76rem; font-weight:700; letter-spacing:-.01em; white-space:nowrap; }
   .pv-hero{ padding:26px 16px 20px; }
   .pv-hero .pv-kicker{ font-size:.68rem; letter-spacing:.15em; text-transform:uppercase; color:var(--pv-main); font-weight:800; }
   .pv-hero h4{ margin:6px 0 8px; font-size:clamp(1.35rem, 3.4vw, 1.85rem); font-weight:700; line-height:1.06; letter-spacing:-.03em; }
   .pv-hero p{ margin:0 0 14px; opacity:.82; max-width:46ch; font-size:.92rem; line-height:1.55; font-weight:500; }
   .pv-hero .pv-ctas{ display:flex; flex-wrap:wrap; gap:8px; }
   .pv-hero .pv-ctas span{ font-family:var(--font-display); border-radius:999px; padding:9px 16px; font-weight:700; font-size:.83rem; letter-spacing:-.01em; }
-  .pv-hero .pv-ctas .a{ background:var(--pv-main); color:#fff; }
+  .pv-hero .pv-ctas .a{ background:var(--pv-main); color:var(--pv-on-main); }
   .pv-hero .pv-ctas .b{ border:2px solid var(--pv-main); color:var(--pv-main); }
   .pv-strip{ display:flex; flex-wrap:wrap; gap:8px; padding:0 16px 18px; }
   .pv-strip .pv-chip{ background:var(--pv-acc); color:var(--pv-ink); border-radius:10px; padding:10px 12px; flex:1 1 110px; }
@@ -283,16 +283,16 @@
     padding:9px 10px; font:inherit; font-size:.85rem; background:var(--pv-bg); color:var(--pv-ink); min-height:40px;
   }
   .pv-form button{
-    background:var(--pv-main); color:#fff; border:none; border-radius:999px; padding:10px 16px;
+    background:var(--pv-main); color:var(--pv-on-main); border:none; border-radius:999px; padding:10px 16px;
     font:inherit; font-weight:700; font-size:.85rem; cursor:pointer; min-height:44px;
   }
   .pv-form .sent{ font-size:.8rem; font-weight:600; color:var(--pv-main); margin:0; opacity:1; }
   .pv-form .sent[hidden]{ display:none; }
-  .pv-foot{ padding:10px 16px; background:var(--pv-main); color:#fff; font-size:.75rem; display:flex; flex-wrap:wrap; gap:4px 14px; justify-content:space-between; }
+  .pv-foot{ padding:10px 16px; background:var(--pv-main); color:var(--pv-on-main); font-size:.75rem; display:flex; flex-wrap:wrap; gap:4px 14px; justify-content:space-between; }
   .pv-socials{ display:flex; align-items:center; flex-wrap:wrap; gap:8px; margin:0 16px 16px; padding:12px 14px; border:1px solid color-mix(in srgb, var(--pv-ink) 16%, transparent); border-radius:10px; }
   .pv-socials .pv-soc-label{ font-size:.78rem; font-weight:800; letter-spacing:.02em; margin-right:2px; }
   .pv-socials .pv-soc-note{ width:100%; margin:2px 0 0; font-size:.75rem; opacity:.72; line-height:1.45; }
-  .soc{ display:inline-flex; align-items:center; justify-content:center; width:34px; height:34px; border-radius:999px; background:var(--pv-main); color:var(--pv-bg); flex:none; }
+  .soc{ display:inline-flex; align-items:center; justify-content:center; width:34px; height:34px; border-radius:999px; background:var(--pv-main); color:var(--pv-on-main); flex:none; }
   .soc svg{ width:17px; height:17px; display:block; fill:currentColor; }
   .soc.alt{ background:transparent; color:var(--pv-main); border:1.5px solid var(--pv-main); }
 
@@ -675,9 +675,9 @@
               ["Tap-to-call & Maps", "One tap to call or get directions."],
               ["Google reviews up front", "Proof where customers decide."]],
       palettes: [
-        { name:"Charcoal Classic", bg:"#191919", ink:"#f2efe4", main:"#c9962e", acc:"#3a3a3a" },
-        { name:"Tomato & Basil", bg:"#fdf8ee", ink:"#2b2118", main:"#b3392e", acc:"#f3d27a" },
-        { name:"Fresh Italian", bg:"#f4f8f1", ink:"#1e2b1a", main:"#2e7d32", acc:"#e4572e" }
+        { name:"Charcoal Classic", bg:"#191919", ink:"#f2efe4", main:"#c9962e", acc:"#3a3a3a", onMain:"#141414" },
+        { name:"Tomato & Basil", bg:"#fdf8ee", ink:"#2b2118", main:"#b3392e", acc:"#f3d27a", onMain:"#ffffff" },
+        { name:"Fresh Italian", bg:"#f4f8f1", ink:"#1e2b1a", main:"#2e7d32", acc:"#f0a868", onMain:"#ffffff" }
       ],
       features: ["<strong>Menu that ranks on Google</strong> — real text, not a photo",
                  "<strong>Ordering links</strong> — the service you already use",
@@ -704,9 +704,9 @@
               ["Estimate form", "Vehicle details straight to your email."],
               ["Trust builders", "Warranty and reviews up front."]],
       palettes: [
-        { name:"Asphalt Warm", bg:"#1c1c1e", ink:"#f0efe6", main:"#d98a1f", acc:"#3d3d40" },
-        { name:"Shop Blue", bg:"#f2f6fa", ink:"#16222e", main:"#1f5fa8", acc:"#f2b33c" },
-        { name:"Clean Bay", bg:"#ffffff", ink:"#20242a", main:"#0f766e", acc:"#dbeafe" }
+        { name:"Asphalt Warm", bg:"#1c1c1e", ink:"#f0efe6", main:"#d98a1f", acc:"#3d3d40", onMain:"#141414" },
+        { name:"Shop Blue", bg:"#f2f6fa", ink:"#16222e", main:"#1f5fa8", acc:"#f2b33c", onMain:"#ffffff" },
+        { name:"Clean Bay", bg:"#ffffff", ink:"#20242a", main:"#0f766e", acc:"#dbeafe", onMain:"#ffffff" }
       ],
       features: ["<strong>Service pages</strong> — each one Google can rank",
                  "<strong>Estimate form</strong> — more booked bays, fewer vague calls",
@@ -733,9 +733,9 @@
               ["Online booking", "Book anytime, no messages needed."],
               ["Price list", "Clear prices, no surprises."]],
       palettes: [
-        { name:"Barber Classic", bg:"#141414", ink:"#f2efe4", main:"#c9962e", acc:"#2c2c2c" },
-        { name:"Blush & Bronze", bg:"#fdf5f2", ink:"#33231f", main:"#b5654d", acc:"#f0d9c8" },
-        { name:"Sage Spa", bg:"#f3f7f2", ink:"#22301f", main:"#5b8266", acc:"#dcead9" }
+        { name:"Barber Classic", bg:"#141414", ink:"#f2efe4", main:"#c9962e", acc:"#2c2c2c", onMain:"#141414" },
+        { name:"Blush & Bronze", bg:"#fdf5f2", ink:"#33231f", main:"#9c4f3a", acc:"#f0d9c8", onMain:"#ffffff" },
+        { name:"Sage Spa", bg:"#f3f7f2", ink:"#22301f", main:"#476b52", acc:"#dcead9", onMain:"#ffffff" }
       ],
       features: ["<strong>Gallery-first</strong> — your work, not stock photos",
                  "<strong>Booking built in</strong> — clients book anytime",
@@ -762,9 +762,9 @@
               ["Quote form", "Job details before the first call."],
               ["Proof everywhere", "Photos and reviews on every page."]],
       palettes: [
-        { name:"Warm Dark", bg:"#171512", ink:"#f3ede0", main:"#d98a1f", acc:"#2e2a22" },
-        { name:"Pro Navy", bg:"#f4f6f9", ink:"#182433", main:"#17456e", acc:"#e8b33c" },
-        { name:"Evergreen", bg:"#f2f7f3", ink:"#1d2b20", main:"#2e6b3e", acc:"#d9e8d2" }
+        { name:"Warm Dark", bg:"#171512", ink:"#f3ede0", main:"#d98a1f", acc:"#2e2a22", onMain:"#141414" },
+        { name:"Pro Navy", bg:"#f4f6f9", ink:"#182433", main:"#17456e", acc:"#e8b33c", onMain:"#ffffff" },
+        { name:"Evergreen", bg:"#f2f7f3", ink:"#1d2b20", main:"#2e6b3e", acc:"#d9e8d2", onMain:"#ffffff" }
       ],
       features: ["<strong>Local SEO built in</strong> — town pages + Google profile",
                  "<strong>Quote form with photos</strong> — see the job first",
@@ -800,6 +800,7 @@
     pv.style.setProperty("--pv-ink", p.ink);
     pv.style.setProperty("--pv-main", p.main);
     pv.style.setProperty("--pv-acc", p.acc);
+    pv.style.setProperty("--pv-on-main", p.onMain || "#ffffff");
 
     var chips = s.chips.map(function(c){ return '<div class="pv-chip"><b>' + c[0] + '</b><small>' + c[1] + '</small></div>'; }).join("");
     var feats = s.feats.map(function(f){ return '<div><b>' + f[0] + '</b><small>' + f[1] + '</small></div>'; }).join("");
